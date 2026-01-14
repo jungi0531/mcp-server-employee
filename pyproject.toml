@@ -1,0 +1,11 @@
+[project]
+name = "server-employee"
+version = "0.1.0"
+description = "Simple MCP server for employee management"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "httpx>=0.28.1",
+    "fastmcp>=0.6.0",
+    "uvicorn>=0.34.0",
+]
